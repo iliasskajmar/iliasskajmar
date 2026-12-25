@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Iliass+%F0%9F%91%8B;AI+in+Health+engineering+student;Learning+ML+%26+deep+learning;Building+in+public+%F0%9F%9A%80" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1500&color=2EA043&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Iliass" alt="Hi, I'm Iliass" />
 
-📍 Essaouira, Morocco 🇲🇦 · 🎓 SUPTECH Santé
+AI in Health engineering student · SUPTECH Santé · Essaouira, Morocco
+
+<a href="https://www.linkedin.com/in/iliass-kajmar-49305b292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://iliasskajmar.github.io/chess-trainer/"><img src="https://img.shields.io/badge/Play_my_chess_app-2EA043?style=for-the-badge" alt="Play my chess app" /></a>
+<a href="mailto:kajmariliass@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=python,php,mysql,html,css,git,ubuntu,vscode" alt="Tools" />
 
 </div>
-
-### 🔭 Right now
--  **Improving:**
-
-📫 kajmariliass@gmail.com
