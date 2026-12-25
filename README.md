@@ -8,8 +8,4 @@ AI in Health engineering student · SUPTECH Santé · Essaouira, Morocco
 <a href="https://iliasskajmar.github.io/chess-trainer/"><img src="https://img.shields.io/badge/Play_my_chess_app-2EA043?style=for-the-badge" alt="Play my chess app" /></a>
 <a href="mailto:kajmariliass@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,php,mysql,html,css,git,ubuntu,vscode" alt="Tools" />
-
 </div>
