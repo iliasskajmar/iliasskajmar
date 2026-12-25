@@ -9,8 +9,6 @@
 </div>
 
 ### 🔭 Right now
--  **Improving:** machine learning & deep learning
--  **Building:** a calorie counter (PHP + MySQL)
--  **Projects:** [chess-trainer](https://github.com/iliasskajmar/chess-trainer) · [datasleuth](https://github.com/iliasskajmar/datasleuth)
+-  **Improving:**
 
 📫 kajmariliass@gmail.com
